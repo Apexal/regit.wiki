@@ -1,0 +1,3 @@
+## What is this for?
+
+With the technology available to us in 2017, most schools are way behind in terms of making the most of free tools that can increase efficiency and productivity in students while also fostering friendships outside of class. Telecommunication tools such as Discord can be applied most effectively to schools like my own where the student body is very diverse and come from near and far.
